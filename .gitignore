@@ -1,0 +1,20 @@
+# Исходные коды проекта PDF извлечения
+src/
+output/
+dist/
+build/
+*.spec
+docs/
+.venv
+venv/
+AGENTS.md
+.vscode/
+
+logs/
+__pycache__/
+*.pyc
+*.pyo
+
+
+
+
